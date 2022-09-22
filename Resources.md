@@ -1,3 +1,4 @@
+## [Resource Links](https://subjectguides.champlain.edu/itscapstone)
 |   | Citation |
 |---|----------|
 | 1 |[Daniel J. Solove (2008).Understanding Privacy.](https://library.champlain.edu/search?/XUnderstanding+Privacy&SORT=D/XUnderstanding+Privacy&SORT=D&SUBKEY=Understanding+Privacy/1%2C387%2C387%2CB/frameset&FF=XUnderstanding+Privacy&SORT=D&1%2C1%2C)|
