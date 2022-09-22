@@ -16,3 +16,4 @@
 |   |_This is the book written by Snowden himself in 2019 speaking about his life, but most importantly how the patriot act and NSA collected data on it’s own citizens. This was a major cornerstone in privacy awareness._ |
 | 8 |Carissa Veliz (2021). Privacy is Power.|
 |   |_This is a fairly new book ,but I know Carissa Veliz is a professor in philosophy in ethics and AI. She is very reputable on the topic._|
+| 9 | [Data Privacy](https://library.champlain.edu/search?/dData+protection./ddata+protection;Ya=2018;Yb=2022/1%2C152%2C0%2CB/frameset&FF=ddata+protection;Ya=2018;Yb=2022&17%2C152%2C/indexsort=-) |
