@@ -1,6 +1,6 @@
 |   | Citation |
 |---|----------|
-| 1 |Daniel J. Solove (2008).Understanding Privacy.|
+| 1 |[Daniel J. Solove (2008).Understanding Privacy.](https://library.champlain.edu/search?/XUnderstanding+Privacy&SORT=D/XUnderstanding+Privacy&SORT=D&SUBKEY=Understanding+Privacy/1%2C387%2C387%2CB/frameset&FF=XUnderstanding+Privacy&SORT=D&1%2C1%2C)|
 |   |_This book is about fundamentally understanding privacy from it’s history and really defining what privacy should be today._|
 | 2 |Michael Bazzell (2021).Extreme Privacy What It Takes To Disappear Third Edition.|
 |   |_This book is a guide on how to use OSINT (Open source intelligence) tools and the methods they use to collect data on us to help find and secure our own data._|
