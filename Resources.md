@@ -10,7 +10,7 @@
 |   |_This is one of the backbones of us still having ownership of our data. People reference this when they ask for their data to be deleted and sent back to them from data brokers._|
 | 5 |Julia Angwin (2014). Dragnet Nation.|
 |   |_This book is very popular and follows this woman on her journey to gain some semblance of privacy online in the "dragnet" we have today._|
-| 6 |Bruce Schneier (2015). Data and Goliath.|
+| 6 |[Bruce Schneier (2015). Data and Goliath.](https://library.champlain.edu/search?/XData+and+Goliath&SORT=DZ/XData+and+Goliath&SORT=DZ&extended=0&SUBKEY=Data+and+Goliath/1%2C9%2C9%2CB/frameset&FF=XData+and+Goliath&SORT=DZ&1%2C1%2C)|
 |   |_This book is by one of the leading cybersecurity professionals. It is interesting that even in 2015 cyber professionals could see how data collection would go rampant._|
 | 7 |Edward Snowden (2019).Permanent Record.|
 |   |_This is the book written by Snowden himself in 2019 speaking about his life, but most importantly how the patriot act and NSA collected data on it’s own citizens. This was a major cornerstone in privacy awareness._ |
